@@ -1,0 +1,16 @@
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.exe
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.deps.json
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.runtimeconfig.json
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.pdb
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.Form1.resources
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.csproj.GenerateResource.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.AssemblyInfoInputs.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.AssemblyInfo.cs
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.csproj.CoreCompileInputs.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\refint\CloneCustomer.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.pdb
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.genruntimeconfig.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\ref\CloneCustomer.dll
